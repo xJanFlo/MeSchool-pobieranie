@@ -4,7 +4,7 @@ Tu leżą instalatory programu **MeSchool**. Najwygodniej pobierać je ze strony
 **[meschool.app/pobierz](https://meschool.app/pobierz)** – jest tam instrukcja instalacji dla każdego systemu
 i sumy SHA-256 do sprawdzenia pliku.
 
-Pliki są w zakładce **[Releases](https://github.com/xJanFlo/meschool-pobieranie/releases)**:
+Pliki są w zakładce **[Releases](https://github.com/xJanFlo/MeSchool-pobieranie/releases)**:
 
 | System | Plik |
 | --- | --- |
